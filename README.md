@@ -1,22 +1,23 @@
-# IT Admin & Security Labs
+# IT Admin Labs — Betredawit Arega
 
-Hands-on labs built while transitioning into IT support, systems administration, and security operations.
+Hands-on cloud and system administration labs, built step by step. Each lab now lives in its own repository — start anywhere, or follow them in order.
 
-| Lab | Topic | Folder |
-|-----|-------|--------|
-| Lab 1 | Active Directory on Azure | [lab1-active-directory](lab1-active-directory/) |
-| Lab 2 | Wireshark & Network Analysis | [lab2-wireshark](lab2-wireshark/) |
-| Lab 3 | Splunk SIEM & Log Analysis | [lab3-splunk](lab3-splunk/) |
-| Lab 4 | ServiceNow ITSM | [lab4-servicenow](lab4-servicenow/) |
-| Lab 5 | Nessus Vulnerability Scanning | [lab5-nessus](lab5-nessus/) |
+## The labs
 
-## Cloud System Admin Labs
+| # | Lab | What it covers | Repo |
+|---|-----|----------------|------|
+| 1 | Active Directory | Windows Server 2025 domain controller on Azure: OUs, security groups, users, Group Policy | [lab1-active-directory](https://github.com/betred6/lab1-active-directory) |
+| 2 | Wireshark & Network Analysis | Packet capture, TCP handshakes, DNS, display filters, cleartext HTTP | [lab2-wireshark](https://github.com/betred6/lab2-wireshark) |
+| 3 | Splunk SIEM | Windows event log ingestion (1,990,392 events), dashboards, alerting | [lab3-splunk](https://github.com/betred6/lab3-splunk) |
+| 4 | ServiceNow ITSM | Incidents, service catalogue, change approvals, reporting | [lab4-servicenow](https://github.com/betred6/lab4-servicenow) |
+| 5 | Nessus Vulnerability Scanning | Credentialed scan, remediation, verification re-scan (22 → 5 findings) | [lab5-nessus](https://github.com/betred6/lab5-nessus) |
+| 6 | NTFS File Server | Terraform-deployed DC + file server + client, NTFS permissions per security group | [ntfs-file-server](https://github.com/betred6/ntfs-file-server) |
+| 7 | Azure RBAC | Role assignments at every scope, least-privilege design | [rbac-access-control](https://github.com/betred6/rbac-access-control) |
+| 8 | Azure Update Manager | Automated weekly patching with maintenance windows | [azure-update-manager](https://github.com/betred6/azure-update-manager) |
+| 9 | Terraform AD Domain Controller | Windows Server 2022 DC on Azure, auto-promoted via Custom Script Extension | [terraform-ad-dc](https://github.com/betred6/terraform-ad-dc) |
 
-A second series from the Cloud Administrator Accelerator — Terraform + PowerShell on Azure. All three were completed; RBAC and AUM were torn down after finishing, and the NTFS VMs are deallocated.
+## How to use these
 
-| Lab | Topic | Folder |
-|-----|-------|--------|
-| NTFS File Server | AD, SMB shares, NTFS permissions per group | [ntfs-file-server](ntfs-file-server/) |
-| RBAC Access Control | Azure RBAC — Owner / VM Contributor / Reader scoped to FS01 | [rbac-access-control](rbac-access-control/) |
-| Azure Update Manager | Patch management & compliance reporting | [azure-update-manager](azure-update-manager/) |
-| Terraform AD DC | Windows Server 2022 VM auto-promoted to AD DC (`corp.betre.com`) | [terraform-ad-dc](terraform-ad-dc/) |
+Every repo is self-contained: a step-by-step README, the code or configuration used, and screenshots or diagrams of the real results. Clone one, follow the README top to bottom, and you'll rebuild the same lab.
+
+> This repository is the index. The lab folders here are the original copies; the per-lab repos above are the maintained versions.
